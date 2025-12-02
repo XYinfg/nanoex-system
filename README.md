@@ -271,14 +271,3 @@ End-to-End Latency:      3.27 ns/op    (306M items/sec)
 
 MIT License - See LICENSE file for details
 
-## Author
-
-Built as a portfolio project to demonstrate production-grade quant dev capabilities.
-
-## Acknowledgments
-
-This project demonstrates skills relevant to:
-- Quantitative Developer roles
-- High-Frequency Trading (HFT) infrastructure
-- Low-latency systems engineering
-- Market microstructure research
